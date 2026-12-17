@@ -1,0 +1,13 @@
+# Bonus: daire_param düğümlerinin parametreleri.
+# Anahtarlar /<namespace>/<düğüm_adı> biçimindedir.
+# dogrusal_hiz burada YOK: o, komut satırındaki hiz1 / hiz2 argümanlarından gelir.
+
+/kt1/daire_param:
+  ros__parameters:
+    acisal_hiz: 1.0        # saat yönünün tersine, büyük daire
+    yayin_frekansi: 10.0
+
+/kt2/daire_param:
+  ros__parameters:
+    acisal_hiz: -2.0       # saat yönünde, daha küçük daire
+    yayin_frekansi: 20.0
